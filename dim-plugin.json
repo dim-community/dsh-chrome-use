@@ -1,0 +1,7 @@
+{
+  "name": "dsh-chrome-use",
+  "version": "0.34.1",
+  "description": "Control Google Chrome tabs from Dim through the bundled dsh-chrome-use stdio MCP server.",
+  "dependencies": "npm",
+  "mcp": "dim/mcp.json"
+}
